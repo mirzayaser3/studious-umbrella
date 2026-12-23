@@ -1,14 +1,10 @@
 # 💻 Software Engineering Projects
 
-This section is for projects that showcase **software development practices** like design patterns, web or desktop apps, REST APIs, or full-stack systems.
+Explore web/backend development, REST APIs, command-line tools, design patterns and testing.
 
-## 💡 Examples of Relevant Projects
+## Runnable examples
 
-- Web apps (React, Vue, Angular, etc.)
-- Backend APIs (Node.js, Django, Flask, etc.)
-- CLI tools
-- Design pattern implementations
-- Unit testing / TDD samples
+- [JSON task manager CLI](task-cli/README.md) — persistence, command parsing and unit tests.
+- [Notes REST API](rest-api/README.md) — GET/POST endpoints, JSON validation and state management.
 
-## 📂 Folder Structure
-
+Both examples use Python's standard library and are intentionally small. Contributions using React, Vue, Node.js, Django or design-pattern demonstrations are welcome; include instructions and tests whenever possible.

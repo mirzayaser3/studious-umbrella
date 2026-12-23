@@ -1,10 +1,10 @@
 # 🤖 Artificial Intelligence Projects
 
-Welcome to the **AI Projects** section! Here, you can contribute machine learning, deep learning, data science, and NLP projects.
+Build and learn machine learning, data science, NLP, recommender systems, or neural-network experimentation.
 
-## 💡 Examples of Relevant Projects
+## Runnable examples
 
-- Classification or regression models
-- Neural network experiments (PyTorch, TensorFlow, etc.)
-- Chatbots, recommendation systems, image processing
-- Data visualizations and analysis notebooks
+- [Naive Bayes text classifier](naive-bayes-classifier/README.md) — a transparent, dependency-free NLP baseline with unit tests.
+- [Content-based recommender](recommender/README.md) — cosine-similarity ranking using bag-of-words vectors.
+
+For more advanced contributions, consider a validated classification/regression project with an evaluation split, notebooks with reproducible data, or PyTorch/TensorFlow experiments. Document accuracy, dataset sources, and limitations; do not present toy predictions as production-ready AI.
