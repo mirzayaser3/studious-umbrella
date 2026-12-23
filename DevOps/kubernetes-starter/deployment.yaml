@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: community-health-api
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: community-health-api
+  template:
+    metadata:
+      labels:
+        app: community-health-api
+    spec:
+      securityContext:
+        runAsNonRoot: true
+      containers:
+        - name: api
+          image: community-health-api:local
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+          resources:
+            requests:
+              cpu: 20m
+              memory: 32Mi
+            limits:
+              cpu: 200m
+              memory: 128Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: community-health-api
+spec:
+  selector:
+    app: community-health-api
+  ports:
+    - port: 8000
+      targetPort: 8000

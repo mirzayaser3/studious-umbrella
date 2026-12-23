@@ -1,14 +1,13 @@
 # 🛠 DevOps Projects
 
-This section is for all **DevOps-related projects** — from CI/CD pipelines to Kubernetes, Infrastructure as Code, observability setups, and automation tools.
+Learn CI/CD, containers, Kubernetes, Infrastructure as Code, observability and automation through small projects.
 
-## 💡 Examples of Relevant Projects
+## Runnable examples
 
-- Dockerized applications
-- GitHub Actions / GitLab CI pipelines
-- Kubernetes manifests or Helm charts
-- Terraform / Pulumi infrastructure code
-- Monitoring setups with Prometheus, Grafana, etc.
+- [Dockerized HTTP API](dockerized-api/README.md) — Python, non-root Docker image, health and metrics endpoints.
+- [Kubernetes starter](kubernetes-starter/README.md) — Deployment, Service, probes and resource requests.
+- [Prometheus observability](observability/README.md) — scrape actual application metrics.
+- [Terraform fundamentals](terraform-local/README.md) — inputs, validation and outputs without cloud credentials.
+- [GitHub Actions starter](github-actions-starter/README.md) — a sample CI workflow (not enabled automatically).
 
-
-
+Start with the Dockerized API; the Kubernetes and observability examples reuse it. These are local demos, not hardened production deployments.
